@@ -97,5 +97,14 @@
   "design": "Shared-row hybrid",
   "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
   "commit": "d56e65dee2a3ab99b20990afcbfbac55af15db15"
+ },
+ {
+  "id": "hypergrey_2",
+  "team": "Hyper Grey",
+  "received": "2026-12-12T19:26:32Z",
+  "status": "waiting",
+  "design": "Three-bank temporal covariance",
+  "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
+  "commit": "153ff252e521bc1cd52431fe6a814fd003599fe8"
  }
 ]
