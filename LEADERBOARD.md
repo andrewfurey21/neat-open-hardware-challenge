@@ -38,7 +38,7 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 | 2026-12-09 21:19:53 | Bandpass-16 | [Bandpass-16 Deep](https://github.com/Pulkit-10-0/bandpass-16-deep/tree/0ae593495123c6e1ab0f131c363801521d6f7593) | in review |
 | 2026-12-11 18:39:20 | Hyper Grey | [Shared-row hybrid](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/d56e65dee2a3ab99b20990afcbfbac55af15db15) | in review |
 | 2026-12-12 19:26:32 | Hyper Grey | [Three-bank temporal covariance](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/153ff252e521bc1cd52431fe6a814fd003599fe8) | in evaluation |
-| 2026-12-14 11:18:48 | Hyper Grey | [Three-bank directional readout](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fe948f3140da8b928bf40ca221fbdccd735f38a3) | waiting |
+| 2026-12-14 11:18:48 | Hyper Grey | [Three-bank directional readout](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fe948f3140da8b928bf40ca221fbdccd735f38a3) | in evaluation |
 
 ## All submissions
 
@@ -46,7 +46,7 @@ Every submission we received, newest first.
 
 | received (UTC) | team | design | status |
 |---|---|---|---|
-| 2026-12-14 11:18:48 | Hyper Grey | [Three-bank directional readout](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fe948f3140da8b928bf40ca221fbdccd735f38a3) | waiting |
+| 2026-12-14 11:18:48 | Hyper Grey | [Three-bank directional readout](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fe948f3140da8b928bf40ca221fbdccd735f38a3) | in evaluation |
 | 2026-12-12 19:26:32 | Hyper Grey | [Three-bank temporal covariance](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/153ff252e521bc1cd52431fe6a814fd003599fe8) | in evaluation |
 | 2026-12-11 18:39:20 | Hyper Grey | [Shared-row hybrid](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/d56e65dee2a3ab99b20990afcbfbac55af15db15) | in review |
 | 2026-12-09 21:19:53 | Bandpass-16 | [Bandpass-16 Deep](https://github.com/Pulkit-10-0/bandpass-16-deep/tree/0ae593495123c6e1ab0f131c363801521d6f7593) | in review |

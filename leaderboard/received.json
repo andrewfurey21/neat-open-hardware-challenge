@@ -111,7 +111,7 @@
   "id": "hypergrey_3",
   "team": "Hyper Grey",
   "received": "2026-12-14T11:18:48Z",
-  "status": "waiting",
+  "status": "in evaluation",
   "design": "Three-bank directional readout",
   "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
   "commit": "fe948f3140da8b928bf40ca221fbdccd735f38a3"
