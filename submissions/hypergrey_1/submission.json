@@ -1,0 +1,58 @@
+{
+  "team": "Hyper Grey",
+  "design": "Shared-row hybrid",
+  "category": "one netlist: hardwired weights + flip-flops, no SRAM",
+  "rtl": [
+    "rtl/neat_decoder.v",
+    "rtl/neat_fb.v",
+    "rtl/neat_snn.v",
+    "rtl/neat_neuron.v",
+    "rtl/neat_hold.v",
+    "rtl/neat_clkgate.v"
+  ],
+  "clock_period_ns": 200,
+  "utilisation_pct": 20,
+  "pipeline": {
+    "train": "pipeline/run_pipeline.sh train {data_dir}",
+    "generate": "pipeline/run_pipeline.sh generate {session}"
+  },
+  "notes": "Extends MASIHA's Apache-2.0 hybrid with banked spiking ROM row decoders, four-element filter snapshot clock gates, and proof-guarded removal of unreachable positive saturation. A short-trace readout is fitted on chronological training and validation windows. The hidden networks and their original training pipeline are credited in README.md.",
+  "sessions": {
+    "indy_20160622_01": {
+      "affine": {
+        "x": [
+          6.1110671e-05,
+          0.000166613721
+        ],
+        "y": [
+          2.6460207e-05,
+          -1.205242e-06
+        ]
+      }
+    },
+    "indy_20160630_01": {
+      "affine": {
+        "x": [
+          9.4959342e-05,
+          -0.000321548964
+        ],
+        "y": [
+          9.2035864e-05,
+          -0.000183313115
+        ]
+      }
+    },
+    "indy_20170131_02": {
+      "affine": {
+        "x": [
+          5.674779e-05,
+          -0.000336120014
+        ],
+        "y": [
+          3.0025048e-05,
+          -0.000121634209
+        ]
+      }
+    }
+  }
+}

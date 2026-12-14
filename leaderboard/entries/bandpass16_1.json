@@ -1,0 +1,49 @@
+{
+ "id": "bandpass16_1",
+ "team": "Bandpass-16",
+ "members": [],
+ "repository": "https://github.com/Pulkit-10-0/bandpass-16-deep",
+ "commit": "0ae593495123c6e1ab0f131c363801521d6f7593",
+ "folder": "submissions/bandpass16_1",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-09T21:19:53Z",
+ "evaluated": "2026-12-10",
+ "design": "Bandpass-16 Deep",
+ "clock_period_ns": 4000,
+ "score_r2_mean": 0.6777707999125485,
+ "p_avg_uW_mean": 27.542984907297342,
+ "cells": 91931,
+ "cell_area_um2": 855096,
+ "die_area_um2": 1775050,
+ "utilisation_pct": 35,
+ "eligible": false,
+ "problems": [
+  "average power 27.543 \u00b5W above the limit of 10 \u00b5W"
+ ],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "regenerated_copy_evaluated": false,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.7552572306460463,
+   "p_avg_uW": 27.508429174626475,
+   "e_bin_nJ": 110.0337166985059
+  },
+  "indy_20160630_01": {
+   "r2": 0.583955611756667,
+   "p_avg_uW": 27.464208538173644,
+   "e_bin_nJ": 109.85683415269456
+  },
+  "indy_20170131_02": {
+   "r2": 0.6940995573349324,
+   "p_avg_uW": 27.656317009091918,
+   "e_bin_nJ": 110.62526803636767
+  }
+ },
+ "challenge_commit": "v1.0-37-gafc6d0d"
+}

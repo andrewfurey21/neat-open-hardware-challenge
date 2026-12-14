@@ -1,0 +1,53 @@
+{
+  "team": "Bandpass-16",
+  "design": "Bandpass-16 Deep",
+  "category": "Causal compact neural decoder",
+  "rtl": [
+    "rtl/neat_decoder.v"
+  ],
+  "clock_period_ns": 4000,
+  "utilisation_pct": 35,
+  "sessions": {
+    "indy_20160622_01": {
+      "affine": {
+        "x": [
+          0.00011800443405081844,
+          0.0
+        ],
+        "y": [
+          6.727178783412187e-05,
+          0.0
+        ]
+      }
+    },
+    "indy_20160630_01": {
+      "affine": {
+        "x": [
+          0.0001588241680059804,
+          0.0
+        ],
+        "y": [
+          0.00014079099538205354,
+          0.0
+        ]
+      }
+    },
+    "indy_20170131_02": {
+      "affine": {
+        "x": [
+          0.00015851282927924432,
+          0.0
+        ],
+        "y": [
+          0.00012617247331588215,
+          0.0
+        ]
+      }
+    }
+  },
+  "pipeline": {
+    "train": "pipeline/run_pipeline.sh train {data_dir}",
+    "generate": "pipeline/run_pipeline.sh generate {session}"
+  },
+  "notes": "Compact 40/24-unit neural decoder with four trace contrasts and recency-weighted masked-data training."
+}

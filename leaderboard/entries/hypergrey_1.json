@@ -1,0 +1,47 @@
+{
+ "id": "hypergrey_1",
+ "team": "Hyper Grey",
+ "members": [],
+ "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
+ "commit": "d56e65dee2a3ab99b20990afcbfbac55af15db15",
+ "folder": "submissions/hypergrey_1",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-11T18:39:20Z",
+ "evaluated": "2026-12-13",
+ "design": "Shared-row hybrid",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7628919655233753,
+ "p_avg_uW_mean": 5.0447923862336035,
+ "cells": 229889,
+ "cell_area_um2": 2179090,
+ "die_area_um2": 7602400,
+ "utilisation_pct": 20,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "regenerated_copy_evaluated": false,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8191646429841921,
+   "p_avg_uW": 5.777285230327302,
+   "e_bin_nJ": 23.109140921309205
+  },
+  "indy_20160630_01": {
+   "r2": 0.6870919296940966,
+   "p_avg_uW": 4.626618661345107,
+   "e_bin_nJ": 18.50647464538043
+  },
+  "indy_20170131_02": {
+   "r2": 0.7824193238918374,
+   "p_avg_uW": 4.730473267028401,
+   "e_bin_nJ": 18.921893068113604
+  }
+ },
+ "challenge_commit": "v1.0-40-gca663c5"
+}

@@ -22,6 +22,7 @@ Every other eligible entry, ordered by score. An entry that sets no record can s
 
 | received (UTC) | team | design | score R² | power µW | cells | area mm² (utilisation) | clock |
 |---|---|---|---|---|---|---|---|
+| 2026-12-11 18:39:20 | Hyper Grey | [Shared-row hybrid](submissions/hypergrey_1/EVALUATION.md) | 0.7629 | 5.04 | 229 889 | 7.60 (20 %) | 5 MHz |
 | 2026-12-05 22:53:00 | MASIHA | [hybrid: 4-bit filter-bank network + two sparse spiking networks, one read-out](submissions/masiha_2/EVALUATION.md) | 0.7628 | 8.63 | 265 819 | 8.71 (20 %) | 5 MHz |
 | 2026-12-04 08:40:45 | MASIHA | [sparse recurrent SNN 96-288-2, coarse weights, one clock gate per neuron](submissions/masiha_1/EVALUATION.md) | 0.7383 | 3.61 | 162 388 | 5.81 (20 %) | 5 MHz |
 | 2026-12-04 15:44:29 | KS^2 | [recurrent SNN 96-256-2, spike-rate-penalised training, shared ROM row decoders](submissions/ks2_1/EVALUATION.md) | 0.7372 | 4.74 | 232 978 | 6.20 (20 %) | 5 MHz |
@@ -35,8 +36,6 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 
 | received (UTC) | team | design | status |
 |---|---|---|---|
-| 2026-12-09 21:19:53 | Bandpass-16 | [Bandpass-16 Deep](https://github.com/Pulkit-10-0/bandpass-16-deep/tree/0ae593495123c6e1ab0f131c363801521d6f7593) | in review |
-| 2026-12-11 18:39:20 | Hyper Grey | [Shared-row hybrid](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/d56e65dee2a3ab99b20990afcbfbac55af15db15) | in review |
 | 2026-12-12 19:26:32 | Hyper Grey | [Three-bank temporal covariance](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/153ff252e521bc1cd52431fe6a814fd003599fe8) | in evaluation |
 | 2026-12-14 11:18:48 | Hyper Grey | [Three-bank directional readout](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fe948f3140da8b928bf40ca221fbdccd735f38a3) | in evaluation |
 
@@ -48,8 +47,8 @@ Every submission we received, newest first.
 |---|---|---|---|
 | 2026-12-14 11:18:48 | Hyper Grey | [Three-bank directional readout](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fe948f3140da8b928bf40ca221fbdccd735f38a3) | in evaluation |
 | 2026-12-12 19:26:32 | Hyper Grey | [Three-bank temporal covariance](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/153ff252e521bc1cd52431fe6a814fd003599fe8) | in evaluation |
-| 2026-12-11 18:39:20 | Hyper Grey | [Shared-row hybrid](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/d56e65dee2a3ab99b20990afcbfbac55af15db15) | in review |
-| 2026-12-09 21:19:53 | Bandpass-16 | [Bandpass-16 Deep](https://github.com/Pulkit-10-0/bandpass-16-deep/tree/0ae593495123c6e1ab0f131c363801521d6f7593) | in review |
+| 2026-12-11 18:39:20 | Hyper Grey | [Shared-row hybrid](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/d56e65dee2a3ab99b20990afcbfbac55af15db15) | [evaluated](submissions/hypergrey_1/EVALUATION.md) |
+| 2026-12-09 21:19:53 | Bandpass-16 | [Bandpass-16 Deep](https://github.com/Pulkit-10-0/bandpass-16-deep/tree/0ae593495123c6e1ab0f131c363801521d6f7593) | [evaluated](submissions/bandpass16_1/EVALUATION.md) |
 | 2026-12-07 00:34:00 | MASIHA | [hybrid: filter-bank network with a dead-band on a lean circuit + 2 sparse SNNs](https://github.com/aminyld/MASIHA/tree/0829bdd2f2ba544d4d19cb6a7d2c856648a9ce3d) | [evaluated](submissions/masiha_3/EVALUATION.md) |
 | 2026-12-06 04:07:19 | Akshobhya | [SNN-FB, lower power: 3x80 recurrent SNN + filter-bank PoT net, rebuilt netlists](https://github.com/noahwithoutark22/neat-snnfb-lowpower-akshobhya/tree/64db8d9fa324dc082506ce8ba53dcbb13a9bb921) | [evaluated](submissions/akshobhya_2/EVALUATION.md) |
 | 2026-12-05 22:53:00 | MASIHA | [hybrid: 4-bit filter-bank network + two sparse spiking networks, one read-out](https://github.com/aminyld/MASIHA_v2/tree/2c44744915b677c7564fb0bbcecf0516ba866663) | [evaluated](submissions/masiha_2/EVALUATION.md) |
